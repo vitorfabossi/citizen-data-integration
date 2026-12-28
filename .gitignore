@@ -1,0 +1,13 @@
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pem
+*.key
+*.p12
+*.sso
+*.zip
+*.log
+wallet*/
+privado/
+*.csv
